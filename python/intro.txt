@@ -1,0 +1,39 @@
+Python 
+
+- high level , interpreter , Programming Language 
+- general purpose 
+- cross platform
+
+high level 
+low level 
+machine Level 
+dynamic type 
+
+case sensitive
+interpreter / compiler 
+
+
+features 
+
+easy to learn 
+simple syntax 
+
+identifier( )
+
+1. it may contain numbers and characters 
+2. cannot start with numbers 
+3. special characters are not allowed except underscore
+4. whitespace characters are not allowed
+5. Reserved keywords are not allowed 
+
+
+variables:
+  - container 
+
+
+
+
+
+
+
+
