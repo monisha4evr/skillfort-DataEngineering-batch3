@@ -156,3 +156,5 @@ print(len(a))
 del a 
 print(a)
 
+a="apple"
+print(a[10:4])
