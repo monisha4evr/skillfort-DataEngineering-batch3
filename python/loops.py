@@ -142,9 +142,96 @@ loops
 
 
 
+# nested Loop
+
+outer => controls row 
+inner => controls column and displaying Values 
+
+# ***
+# ***
+# ***
+
+
+for i in range(1,4): # [1,2,3]
+     for j in range(1,4): # [1,2,3]
+          print("*",end=" ")
+     print()
+
+
+# execution flow 
+
+i=1 
+     j=1   *
+     j=2   *
+     j=3   * 
+i=2 
+     j=1   *
+     j=2   *
+     j=3   * 
+i=3
+     j=1   *
+     j=2   *
+     j=3   * 
 
 
 
+123
+123
+123
+
+for i in range(1,4): # [1,2,3]
+     for j in range(1,4): # [1,2,3]
+          print(j,end=" ")
+     print()
 
 
+111
+222
+333
+
+for i in range(1,4): # [1,2,3]
+     for j in range(1,4): # [1,2,3]
+          print(i,end=" ")
+     print()
+
+
+for i in range(1,4): #[1,2,3]
+     for j in range(i):
+          print("*",end="")
+     print()
+
+#execution flow 
+i=1 
+     j=0   #range(1)=>[0]  *
+
+i=2 
+     j=0     # range(2)=> [0,1] * *
+     j=1   
+
+i=3 
+     j=0    # range(3)=> [0,1,2] * * *
+     j=1 
+     j=2
+
+
+
+1
+12
+123
+
+1
+22
+333
+
+
+for i in range(1,4):
+     for j in range():
+          print(" ")
+     for k in range():
+          print("*")
+
+
+  *
+ **
+***
 

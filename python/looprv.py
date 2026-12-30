@@ -280,7 +280,205 @@ print(result)
 
 
 
+Function:
+--------
+
+- reusable block of code . to perform some specific Task  
+
+
+types : 
+1. build in (method)
+2. user defined 
+3. recursion 
+4. lambda 
+
+syntax: 
+1. function calling 
+2. function definition /declaration
+
+
+def function_name():
+    statement 
+
+function_name() 
+
+# argument  => actual value (calling)
+# parameter => alias name (definition)
+# return => keyword it returns the value to calling 
+# NOTE: argument and parameter counts need to be same
+
+def greet():
+    print("Welcome to Python Programming")
+
+greet()
+
+
+types:
+1. without argument without return 
+2. without argument with return 
+3. with argument without return 
+4. with argument with return
+
+2. without argument with return 
+
+def add():
+    a=10
+    b=20
+    c=a+b
+    return  c
+
+a=add()
+print(a)
+
+print(add())
+
+
+3. with argument without return 
+
+def add(x,y):
+    print(x+y)
+
+add(2,4)
+
+
+4. with argument with return
+
+def add(x,y):
+    return(x+y)
+
+print(add(2,4))
+
+a=10
+b=20
+def add(a,b):
+    print(a+b)
+add(a,b)
+
+a=10
+b=20
+def add():
+    print(a+b)
+add()
+
+
+def add():
+    a=10
+    b=20
+    print(a+b)
+add()
+
+print(a,b)
 
 
 
+def add(x,y,c):
+    return(x+y)  
+
+print(add(2,4)) # TypeError: add() missing 1 required positional argument: 'c' 
+
+
+# types of Arguments 
+1. positional Arguments
+2. keyword argument 
+3. arbitary argument 
+4. default argument 
+
+
+1. positional Arguments
+def mul(a,b):
+    print(a*b)
+
+mul(5,2)
+
+
+2. keyword argument 
+
+def display(a,b):
+    print(a,b)
+
+display(b=5,a=2)
+
+def display(a,b,c):
+    print(a,b,c)
+
+display(9,c=5,b=2)
+
+3. default argument
+
+def display(a,b,c=0,d=None):
+    print(a,b,c,d)
+
+display(1,2)
+display(1,2,3)
+display(1,2,3,4)
+display(1,2,3,4,5)
+
+
+4. arbitary argument 
+1. positional length  (*)
+2. keyword length (**)
+
+a,b=[10,20]
+print(a,b)
+
+def display(a,*b):
+    print(a,b)
+
+display(1,2,3,4,5)
+print(type(display))
+
+
+def display(a,**b):
+    print(a,b)
+
+display(a=1,b=2,c=3,d=4,e=5)
+
+
+def display(a,b,c,/):
+    print(a,b,c)
+
+display(1,2,c=3) # TypeError: display() got some positional-only arguments passed as keyword arguments: 'c'
+
+
+def display(*,a,b,c):
+    print(a,b,c)
+
+display(1,b=2,c=3) # TypeError: display() takes 0 positional arguments but 1 positional argument (and 2 keyword-only arguments) were given
+
+
+
+# lambda
+- single line expression 
+- cannot do complex task 
+- anonymous 
+
+a=5 
+def fun(a):
+    print("Even" if a%2==0 else "odd")
+fun(a)
+
+
+Syntax: lambda argument:expression 
+
+
+var=lambda a: "Even" if a%2==0 else "odd"
+print(type(var))
+print(var(10))
+
+
+var=10
+print(type(var))
+
+
+def fact(n):
+    if n==1:
+        return 1
+    return n*fact(n-1)
+print(fact(5))
+
+
+# 5*fact(4)
+# 5*4*fact(3)
+# 5*4*3*fact(2)
+# 5*4*3*2*1=>120
 
